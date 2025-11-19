@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <title>TinyLink – Stats</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="bg-gray-100 min-h-screen flex justify-center p-6">
+
+    <div class="max-w-2xl w-full bg-white p-8 rounded-2xl shadow-lg space-y-6">
+
+        <!-- Back Button -->
+        <a href="/" class="text-blue-600 hover:underline flex items-center gap-1">
+            <span>&larr;</span> Back to Dashboard
+        </a>
+
+        <!-- Title -->
+        <h1 class="text-3xl font-extrabold text-gray-800">
+            Link <span class="text-blue-600">Statistics</span>
+        </h1>
+
+        <!-- Loading -->
+        <div id="loading" class="text-center text-gray-600">
+            Loading stats…
+        </div>
+
+        <!-- Error -->
+        <div id="error" class="hidden text-center text-red-600 font-semibold"></div>
+
+        <!-- Stats -->
+        <div id="stats" class="hidden space-y-6">
+
+            <!-- Card -->
+            <div class="bg-gray-50 border rounded-xl p-5 shadow-inner space-y-3">
+
+                <p class="text-lg">
+                    <span class="font-semibold text-gray-700">Short Code:</span>
+                    <span id="sCode" class="font-mono text-blue-700"></span>
+                </p>
+
+                <p class="text-lg">
+                    <span class="font-semibold text-gray-700">Target URL:</span>
+                    <a id="sUrl" class="text-blue-600 underline break-words" target="_blank"></a>
+                </p>
+
+                <p class="text-lg">
+                    <span class="font-semibold text-gray-700">Total Clicks:</span>
+                    <span id="sClicks" class="font-bold text-green-600"></span>
+                </p>
+
+                <p class="text-lg">
+                    <span class="font-semibold text-gray-700">Created At:</span>
+                    <span id="sCreated"></span>
+                </p>
+
+                <p class="text-lg">
+                    <span class="font-semibold text-gray-700">Last Clicked:</span>
+                    <span id="sLast"></span>
+                </p>
+
+            </div>
+
+            <!-- Buttons -->
+            <div class="flex gap-3">
+
+                <button id="openBtn"
+                
+                    class="w-full bg-blue-600 text-white p-3 rounded-lg shadow hover:bg-blue-700 transition">
+                    Open Link
+                    
+                </button>
+
+                <button id="copyBtn"
+                    class="w-full bg-gray-200 text-gray-800 p-3 rounded-lg shadow hover:bg-gray-300 transition">
+                    Copy URL
+                </button>
+
+                <button id="deleteBtn"
+                    class="w-full bg-red-600 text-white p-3 rounded-lg shadow hover:bg-red-700 transition">
+                    Delete
+                </button>
+
+            </div>
+        </div>
+
+    </div>
+
+    <script src="/app.js"></script>
+</body>
+
+</html>
